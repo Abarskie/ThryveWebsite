@@ -63,6 +63,7 @@ if (story) {
 
   function layout() {
     inset = header.offsetHeight;
+    document.documentElement.style.setProperty('--head', inset + 'px');
     const available = innerHeight - inset;
     stride = 0;
     controls.hidden = !desktop.matches;
